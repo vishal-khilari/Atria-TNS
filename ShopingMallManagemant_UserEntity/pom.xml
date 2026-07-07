@@ -9,9 +9,9 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.withoutcomponentbased</groupId>
-	<artifactId>shopingmallmanagemant1</artifactId>
+	<artifactId>ShopingMallManagemant_UserEntity</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>shopingmallmanagemant1</name>
+	<name>ShopingMallManagemant_UserEntity</name>
 	<description/>
 	<url/>
 	<licenses>
